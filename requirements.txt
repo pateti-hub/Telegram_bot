@@ -1,0 +1,9 @@
+# -----------------------------------------------------------------------------
+# Dependencies for the Beautiful.ai Telegram Bot
+# Install with:  pip install -r requirements.txt
+# Recommended: use a virtual environment (python -m venv venv && source venv/bin/activate)
+# -----------------------------------------------------------------------------
+
+python-telegram-bot==21.11   # modern asyncio-based Telegram Bot API wrapper
+requests==2.32.3             # HTTP client for the Beautiful.ai REST API
+python-dotenv==1.1.1         # load BEAUTIFUL_AI_API_KEY / TELEGRAM_BOT_TOKEN from .env
